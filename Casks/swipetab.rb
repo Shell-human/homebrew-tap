@@ -8,7 +8,7 @@ cask "swipetab" do
   homepage "https://github.com/Shell-human/SwipeTab"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "SwipeTab.app"
 
